@@ -15,7 +15,7 @@ echo phpinfo();
 
 ![image](https://user-images.githubusercontent.com/6774062/178118192-3b5ca2bb-e35f-4d9d-ba34-a417bf55b839.png)
 
-Lib download: https://windows.php.net/downloads/pecl/releases/ssh2/1.3.1/php_ssh2-1.3.1-8.1-ts-vs16-x64.zip
-Copy files to c:\xampp\php\ext folder
-Edit php.ini: extension=php_ssh2.dll
-Restart xampp
+* Lib download: https://windows.php.net/downloads/pecl/releases/ssh2/1.3.1/php_ssh2-1.3.1-8.1-ts-vs16-x64.zip
+* Copy files to c:\xampp\php\ext folder
+* Edit php.ini: extension=php_ssh2.dll
+* Restart xampp
