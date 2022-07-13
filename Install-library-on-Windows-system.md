@@ -16,7 +16,7 @@ echo phpinfo();
 ![image](https://user-images.githubusercontent.com/6774062/178118192-3b5ca2bb-e35f-4d9d-ba34-a417bf55b839.png)
 
 
-* Copy files to c:\xampp\php\ext folder
+* Copy files to *c:\xampp\php\ext* folder
 * Edit php.ini: extension=php_ssh2.dll
 * Restart xampp
 
